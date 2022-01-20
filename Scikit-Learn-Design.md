@@ -6,4 +6,16 @@ L'API (Application Programming Interface) Scitkit-Learn est remarquablement bien
 
 Tous les objets partagent une interface simple et cohérente
 
-### La suite à venir
+### Estimateurs
+
+### Transformateurs
+
+### Prédicteurs
+
+## Inspection
+
+## Non-prolifération des classes
+
+## Composition
+
+## Valeurs par défaut
