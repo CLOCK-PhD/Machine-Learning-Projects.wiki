@@ -6,4 +6,4 @@
 
 - [Scikit-Learn Design](https://github.com/CLOCK-PhD/Machine-Learning-Projects/wiki/Scikit-Learn-Design)
 
-** Notes **
+**Notes**
